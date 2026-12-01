@@ -1,18 +1,18 @@
 {
-  "_설명": "영상 골라 보내기 목록(값은 이 파일 한 곳에만 둠). 순서는 유튜브에 올린 순이며 views(조회수, 클로드가 토요일마다 적음)가 큰 순서로 보여 주고 값이 없으면 이 순서로 보여 줌. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호(쇼츠 주소 끝), text=카드 제목(20자 안팎, 날짜나 안내 문구 없이 영상 제목만), target=대상, image=카드 그림 800x400.",
+  "_설명": "영상 골라 보내기 목록(값은 이 파일 한 곳에만 둠). 순서는 유튜브에 올린 순이며 views(조회수, 클로드가 토요일마다 적음)가 큰 순서로 보여 주고 값이 없으면 이 순서로 보여 줌. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호(쇼츠 주소 끝), text=카드 제목(20자 안팎, 날짜나 안내 문구 없이 영상 제목만), target=대상, image=카드 그림 800x800(assets/share_sq, 가운데 800x400에 영상 그림, 위아래는 흐린 바탕. 카카오톡 카드 칸이 정사각이든 2:1이든 글자가 잘리지 않게, 12/2 85호).",
   "description": "감정과 관계를 배우는 예수전도단 독수리가정상담학교(BEFCS)",
   "videos": [
-    { "id": "edBDs_sA168", "views": 1308, "text": "아이는 왜 이어폰부터 낄까요?", "target": "부모와 자녀", "image": "assets/share/edBDs_sA168.jpg" },
-    { "id": "qrmMnHFVNJc", "views": 1207, "text": "「말을 말자」의 속뜻은 무엇일까요?", "target": "부부", "image": "assets/share/qrmMnHFVNJc.jpg" },
-    { "id": "HuJdtBmE5_w", "text": "양말 한 짝에 왜 이렇게 화가 날까?", "target": "부모와 자녀", "image": "assets/share/HuJdtBmE5_w.jpg" },
-    { "id": "n2VXRo27K1w", "text": "교회 봉사 총무가 제일 많이 하는 말", "target": "교회", "image": "assets/share/n2VXRo27K1w.jpg" },
-    { "id": "E0byjeFHNx4", "views": 475, "text": "옳은 말인데 왜 싸움이 될까", "target": "강의", "image": "assets/share/E0byjeFHNx4.jpg" },
-    { "id": "PTggT5aUYZU", "text": "부탁일까, 강요일까", "target": "강의", "image": "assets/share/PTggT5aUYZU.jpg" },
-    { "id": "zKkYoEU_K9g", "text": "나를 비난하는 말, 이렇게 들어 보세요", "target": "강의", "image": "assets/share/zKkYoEU_K9g.jpg" },
-    { "id": "F0ztqlpJnuM", "text": "슬픔은 무엇을 알려 줄까", "target": "강의", "image": "assets/share/F0ztqlpJnuM.jpg" },
-    { "id": "Qm3ib5EVLbo", "text": "비난하는 말 속에 숨은 바람", "target": "강의", "image": "assets/share/Qm3ib5EVLbo.jpg" },
-    { "id": "kKtfKdN34Sw", "text": "화가 나면 뇌가 묻는 단 하나", "target": "강의", "image": "assets/share/kKtfKdN34Sw.jpg" },
-    { "id": "mSdE0WsXYb0", "text": "놓친 것이 자꾸 아른거릴 때", "target": "강의", "image": "assets/share/mSdE0WsXYb0.jpg" },
-    { "id": "kwyNM4VG8J0", "text": "「당신은 늘 그랬어」를 들었을 때", "target": "강의", "image": "assets/share/kwyNM4VG8J0.jpg" }
+    { "id": "edBDs_sA168", "views": 1308, "text": "아이는 왜 이어폰부터 낄까요?", "target": "부모와 자녀", "image": "assets/share_sq/edBDs_sA168.jpg" },
+    { "id": "qrmMnHFVNJc", "views": 1207, "text": "「말을 말자」의 속뜻은 무엇일까요?", "target": "부부", "image": "assets/share_sq/qrmMnHFVNJc.jpg" },
+    { "id": "HuJdtBmE5_w", "text": "양말 한 짝에 왜 이렇게 화가 날까?", "target": "부모와 자녀", "image": "assets/share_sq/HuJdtBmE5_w.jpg" },
+    { "id": "n2VXRo27K1w", "text": "교회 봉사 총무가 제일 많이 하는 말", "target": "교회", "image": "assets/share_sq/n2VXRo27K1w.jpg" },
+    { "id": "E0byjeFHNx4", "views": 475, "text": "옳은 말인데 왜 싸움이 될까", "target": "강의", "image": "assets/share_sq/E0byjeFHNx4.jpg" },
+    { "id": "PTggT5aUYZU", "text": "부탁일까, 강요일까", "target": "강의", "image": "assets/share_sq/PTggT5aUYZU.jpg" },
+    { "id": "zKkYoEU_K9g", "text": "나를 비난하는 말, 이렇게 들어 보세요", "target": "강의", "image": "assets/share_sq/zKkYoEU_K9g.jpg" },
+    { "id": "F0ztqlpJnuM", "text": "슬픔은 무엇을 알려 줄까", "target": "강의", "image": "assets/share_sq/F0ztqlpJnuM.jpg" },
+    { "id": "Qm3ib5EVLbo", "text": "비난하는 말 속에 숨은 바람", "target": "강의", "image": "assets/share_sq/Qm3ib5EVLbo.jpg" },
+    { "id": "kKtfKdN34Sw", "text": "화가 나면 뇌가 묻는 단 하나", "target": "강의", "image": "assets/share_sq/kKtfKdN34Sw.jpg" },
+    { "id": "mSdE0WsXYb0", "text": "놓친 것이 자꾸 아른거릴 때", "target": "강의", "image": "assets/share_sq/mSdE0WsXYb0.jpg" },
+    { "id": "kwyNM4VG8J0", "text": "「당신은 늘 그랬어」를 들었을 때", "target": "강의", "image": "assets/share_sq/kwyNM4VG8J0.jpg" }
   ]
 }
