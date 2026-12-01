@@ -215,9 +215,8 @@
   })();
 </script>
 <script>
-  // 영상 골라 보내기(시험 주소 전용). 목록은 share_videos.json 한 곳. 조회수는 유튜브 공식 자료 창구로 읽고, 열쇠가 없거나 실패하면 목록 순서(올린 순)로 보임.
+  // 영상 골라 보내기(시험 주소 전용). 목록은 share_videos.json 한 곳. 조회수는 목록 파일의 views 값(클로드가 적음)이 큰 순서로 보이고, 값이 없으면 목록 순서(올린 순)로 보임.
   (function () {
-    var YT_KEY = '';   // 유튜브 자료 열쇠: 이 한 줄에만 둠(웹사이트 제한·API 제한을 건 열쇠)
     var SITE = 'https://limjc9-sys.github.io/befcs-media/';
     var BASE = location.pathname.indexOf('/t/') > -1 ? SITE + 't/' : SITE;
     var data = null, cur = '전체';
@@ -258,19 +257,10 @@
         list.appendChild(b);
       });
     }
-    function sortByViews(done) {
-      if (!YT_KEY) { done(); return; }
-      var ids = data.videos.map(function (v) { return v.id; }).join(',');
-      fetch('https://www.googleapis.com/youtube/v3/videos?part=statistics&id=' + ids + '&key=' + YT_KEY)
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) {
-          if (j && j.items && j.items.length) {
-            var m = {}; j.items.forEach(function (i) { m[i.id] = parseInt(i.statistics.viewCount, 10) || 0; });
-            data.videos.forEach(function (v, i) { v._i = i; v._n = (m[v.id] === undefined ? -1 : m[v.id]); });
-            data.videos.sort(function (a, b) { return (b._n - a._n) || (a._i - b._i); });
-          }
-          done();
-        }).catch(function () { done(); });
+    function sortByViews(done) {   // 목록 파일의 views 값이 큰 순서. 값이 없으면 올린 순(목록 순서)
+      data.videos.forEach(function (v, i) { v._i = i; v._n = (typeof v.views === 'number' ? v.views : -1); });
+      data.videos.sort(function (a, b) { return (b._n - a._n) || (a._i - b._i); });
+      done();
     }
     function topVideo(id) {
       var v = find(id); if (!v) return;
