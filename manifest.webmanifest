@@ -1,0 +1,21 @@
+{
+  "name": "독수리가정상담학교 학교 안내",
+  "short_name": "학교 안내",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f6f7f5",
+  "theme_color": "#1f3350",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
