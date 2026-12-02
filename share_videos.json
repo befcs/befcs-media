@@ -1,5 +1,5 @@
 {
-  "_설명": "영상 골라보기 목록(값은 이 파일 한 곳에만 둠). cat=분류 4개(부부·부모와 자녀·감정·화·인간관계·대화, 한국 유튜브 검색 키워드 조사로 정함 12/2), views=조회수(토요일 벤치마킹 때 클로드가 vidIQ로 적음, 12/2 21:55 기준). 화면은 분류마다 views 큰 순 상위 5편만 보이고 누르면 유튜브 쇼츠가 열림. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호, text=영상 제목, image=그림 800x800(assets/share_sq).",
+  "_설명": "영상 골라보기 목록(값은 이 파일 한 곳에만 둠). cat=분류 4개(부부·부모·자녀·감정·화·관계·대화, 한국 유튜브 검색 키워드 조사로 정함 12/2), views=조회수(토요일 벤치마킹 때 클로드가 vidIQ로 적음, 12/2 21:55 기준). 화면은 분류마다 views 큰 순 상위 5편만 보이고 누르면 유튜브 쇼츠가 열림. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호, text=영상 제목, image=그림 800x800(assets/share_sq).",
   "description": "나를 알고 사랑하며 이웃 사랑하기를 배우는 학교",
   "videos": [
     {
@@ -7,7 +7,7 @@
       "views": 1320,
       "text": "아이는 왜 이어폰부터 낄까요?",
       "image": "assets/share_sq/edBDs_sA168.jpg",
-      "cat": "부모와 자녀"
+      "cat": "부모·자녀"
     },
     {
       "id": "qrmMnHFVNJc",
@@ -21,35 +21,35 @@
       "text": "양말 한 짝에 왜 이렇게 화가 날까?",
       "image": "assets/share_sq/HuJdtBmE5_w.jpg",
       "views": 199,
-      "cat": "부모와 자녀"
+      "cat": "부모·자녀"
     },
     {
       "id": "n2VXRo27K1w",
       "text": "교회 봉사 총무가 제일 많이 하는 말",
       "image": "assets/share_sq/n2VXRo27K1w.jpg",
       "views": 345,
-      "cat": "인간관계·대화"
+      "cat": "관계·대화"
     },
     {
       "id": "E0byjeFHNx4",
       "views": 479,
       "text": "옳은 말인데 왜 싸움이 될까",
       "image": "assets/share_sq/E0byjeFHNx4.jpg",
-      "cat": "인간관계·대화"
+      "cat": "관계·대화"
     },
     {
       "id": "PTggT5aUYZU",
       "text": "부탁일까, 강요일까",
       "image": "assets/share_sq/PTggT5aUYZU.jpg",
       "views": 286,
-      "cat": "부모와 자녀"
+      "cat": "부모·자녀"
     },
     {
       "id": "zKkYoEU_K9g",
       "text": "나를 비난하는 말, 이렇게 들어 보세요",
       "image": "assets/share_sq/zKkYoEU_K9g.jpg",
       "views": 884,
-      "cat": "인간관계·대화"
+      "cat": "관계·대화"
     },
     {
       "id": "F0ztqlpJnuM",
@@ -63,7 +63,7 @@
       "text": "비난하는 말 속에 숨은 바람",
       "image": "assets/share_sq/Qm3ib5EVLbo.jpg",
       "views": 284,
-      "cat": "인간관계·대화"
+      "cat": "관계·대화"
     },
     {
       "id": "kKtfKdN34Sw",
