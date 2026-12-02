@@ -1,6 +1,6 @@
 {
   "_설명": "영상 골라 보내기 목록(값은 이 파일 한 곳에만 둠). 순서는 유튜브에 올린 순이며 views(조회수, 클로드가 토요일마다 적음)가 큰 순서로 보여 주고 값이 없으면 이 순서로 보여 줌. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호(쇼츠 주소 끝), text=카드 제목(20자 안팎, 날짜나 안내 문구 없이 영상 제목만), target=대상, image=카드 그림 800x800(assets/share_sq, 가운데 800x400에 영상 그림, 위아래는 흐린 바탕. 카카오톡 카드 칸이 정사각이든 2:1이든 글자가 잘리지 않게, 12/2 85호).",
-  "description": "감정과 관계를 배우는 예수전도단 독수리가정상담학교(BEFCS)",
+  "description": "나를 알고 사랑하며 이웃 사랑하기를 배우는 학교",
   "videos": [
     { "id": "edBDs_sA168", "views": 1308, "text": "아이는 왜 이어폰부터 낄까요?", "target": "부모와 자녀", "image": "assets/share_sq/edBDs_sA168.jpg" },
     { "id": "qrmMnHFVNJc", "views": 1207, "text": "「말을 말자」의 속뜻은 무엇일까요?", "target": "부부", "image": "assets/share_sq/qrmMnHFVNJc.jpg" },
