@@ -60,7 +60,7 @@
   .btn.primary { background:var(--coral); border-color:var(--coral); color:#fff; font-size:19px; min-height:64px; box-shadow:0 6px 16px rgba(240,105,74,.28); }
   .btn.primary small { color:#ffe9e2; }
   .btn:active { transform:scale(.99); }
-  #kakao-share { background:#FEE500; border-color:#FEE500; cursor:pointer; font-family:inherit; }
+  #kakao-share { background:#2b5cb8; border-color:#2b5cb8; color:#fff; min-height:48px; font-size:15px; width:80%; margin:14px auto 0; cursor:pointer; font-family:inherit; }
   #kakao-share[hidden] { display:none; }
   .pair { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:0 0 10px; }
   .pair .btn { margin:0; flex-direction:column; gap:4px; font-size:15px; padding:12px 8px; }
@@ -148,9 +148,7 @@
     <a class="btn kakao" data-goatcounter-click="kakao-chat-button" data-goatcounter-title="카카오톡 채널 문의 단추" href="http://pf.kakao.com/_qxexevX/chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.6 4.7 4.1 5.9l-1 3.7 4.3-2.9c.5.1 1.1.1 1.6.1 5 0 9-3.1 9-6.9S17 3.5 12 3.5z" fill="#3A1D1D"/></svg><span>카카오톡 채널 문의<small>YWAM BEFCS 야간(토요일반)</small></span></a>
   </div>
 
-  <button type="button" class="btn" id="kakao-share" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.6 4.7 4.1 5.9l-1 3.7 4.3-2.9c.5.1 1.1.1 1.6.1 5 0 9-3.1 9-6.9S17 3.5 12 3.5z" fill="#3A1D1D"/></svg>카카오톡으로 보내기</button>
-
-  <section id="pick" hidden>
+    <section id="pick" hidden>
     <h2>영상 골라 보내기 <small>받는 분에 맞게 고르세요</small></h2>
     <div class="pick-chips" id="pick-chips"></div>
     <div id="pick-list"></div>
@@ -167,6 +165,7 @@
   <div class="apply">
     <a class="btn primary" id="apply" data-goatcounter-click="apply-button" data-goatcounter-title="2027 신청서 단추" href="https://docs.google.com/forms/d/e/1FAIpQLScdG3pDfDEPJCYvFzpu9EC_hF-oNbsFGjY6fnjgOTl3JKQNRg/viewform">2027 신청서</a>
     <p>접수는 2027년 3월 5일(금)까지입니다.</p>
+    <button type="button" class="btn" id="kakao-share" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.6 4.7 4.1 5.9l-1 3.7 4.3-2.9c.5.1 1.1.1 1.6.1 5 0 9-3.1 9-6.9S17 3.5 12 3.5z" fill="#fff"/></svg>지인에게 보내기</button>
   </div>
 
   <footer>
@@ -187,7 +186,7 @@
 
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous"></script>
 <script>
-  // 「카카오톡으로 보내기」: 카드 글은 collab 확정 글 1절 안 1. 단추는 등록한 주소(limjc9-sys.github.io)에서만 켬.
+  // 「지인에게 보내기」: 카드 글은 collab 확정 글 1절 안 1. 단추는 등록한 주소(limjc9-sys.github.io)에서만 켬.
   (function () {
     var btn = document.getElementById('kakao-share');
     var HOME = 'https://limjc9-sys.github.io/befcs-media/t/?from=friend';
