@@ -1,0 +1,37 @@
+name: 영상 조회수 갱신
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-views
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: pages
+      - name: 유튜브에서 조회수·새 쇼츠 읽기
+        run: python3 main/tools/update_views.py main/share_videos.json
+      - name: main과 gh-pages에 반영(바뀐 때만)
+        run: |
+          set -e
+          if ! git -C main diff --quiet -- share_videos.json; then
+            cp main/share_videos.json pages/share_videos.json
+            for d in main pages; do
+              git -C $d config user.name "befcs-bot"
+              git -C $d config user.email "befcs-bot@users.noreply.github.com"
+              git -C $d add share_videos.json
+              git -C $d commit -m "영상 조회수·목록 자동 갱신"
+              git -C $d push
+            done
+          fi
