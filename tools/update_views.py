@@ -13,7 +13,7 @@ FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; befcs-views/1.0)', 'Accept-Language': 'ko-KR,ko;q=0.9'}
 RULES = [('부부', r'부부|아내|남편|결혼|신혼'),
          ('부모·자녀', r'엄마|아빠|아들|딸|자녀|부모|사춘기|아이|양말'),
-         ('감정·화', r'화|분노|슬픔|감정|애도|뇌|욱|불안|우울')]
+         ('감정·화', r'화[가를는나낼날난]|분노|슬픔|감정|애도|뇌|욱|불안|우울|속상|서운|외로|두려|놓친|아른')]
 DEFAULT_CAT = '관계·대화'
 
 
@@ -43,8 +43,12 @@ def classify(title):
 
 
 def clean_title(t):
-    t = re.split(r'\s*[#|]\s*', t)[0].strip()
-    return t
+    """제목에서 목록에 쓸 말만 남김: 「인물 | 제목」은 제목, 「제목 | 수업 · 강사」는 제목, 뒤의 #해시태그는 뺌."""
+    parts = [p.strip() for p in t.split('|')]
+    parts = [p for p in parts if not re.search(r'수업|강사', p)] or parts
+    if len(parts) > 1 and len(parts[0]) <= 8:
+        parts = parts[1:]
+    return re.split(r'\s*#', parts[0])[0].strip()
 
 
 def main(path):
@@ -59,7 +63,7 @@ def main(path):
     for vid, f in feed.items():
         if vid in have or not f['short']:
             continue
-        data['videos'].append({'id': vid, 'views': f['views'] or 0, 'text': clean_title(f['title']), 'cat': classify(f['title']),
+        data['videos'].append({'id': vid, 'views': f['views'] or 0, 'text': clean_title(f['title']), 'cat': classify(clean_title(f['title'])),
                                'image': 'https://i.ytimg.com/vi/%s/hqdefault.jpg' % vid})
         changed.append('새 쇼츠 ' + vid)
     if changed:
