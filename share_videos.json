@@ -20,14 +20,14 @@
       "id": "HuJdtBmE5_w",
       "text": "양말 한 짝에 왜 이렇게 화가 날까?",
       "image": "assets/share_sq/HuJdtBmE5_w.jpg",
-      "views": 206,
+      "views": 205,
       "cat": "부모·자녀"
     },
     {
       "id": "n2VXRo27K1w",
       "text": "교회 봉사 총무가 제일 많이 하는 말",
       "image": "assets/share_sq/n2VXRo27K1w.jpg",
-      "views": 369,
+      "views": 363,
       "cat": "관계·대화"
     },
     {
@@ -85,6 +85,13 @@
       "image": "assets/share_sq/kwyNM4VG8J0.jpg",
       "views": 211,
       "cat": "감정·화"
+    },
+    {
+      "id": "6eC3hGmxvRg",
+      "views": 356,
+      "text": "읽고 답 없는 딸, 엄마의 세 가지 반응",
+      "cat": "부모·자녀",
+      "image": "https://i.ytimg.com/vi/6eC3hGmxvRg/hqdefault.jpg"
     }
   ]
 }
