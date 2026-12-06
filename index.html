@@ -171,13 +171,17 @@
 
 </main>
 <script>
-  // 온 곳 표시(?from=yt 등)가 있으면 신청서 12번 문항 「어디서 보고 오셨나요?」를 미리 골라 둡니다(앞 화면과 같은 방식).
+  // 온 곳 표시(?from=yt 등)가 있으면 신청서 「신청 전에 보신 것」(entry.2033340923)을 미리 골라 둡니다.
+  // 「처음 알게 된 곳」(entry.368774284)은 스스로 답하도록 비워 둡니다. 지인 소개는 「어떻게 전해 받으셨나요」(entry.1327565550)도 채웁니다.
   (function () {
-    var names = { yt: '유튜브', ig: '인스타그램', fb: '페이스북', kakao: '카카오톡 채널', blog: '네이버 블로그', home: '홈페이지', friend: '지인 소개' };
+    var seen = { yt: '유튜브 영상', ig: '인스타그램', fb: '페이스북', kakao: '카카오톡 채널', blog: '네이버 블로그 글' };
     var m = /[?&]from=([a-z]+)/.exec(location.search);
     var a = document.getElementById('apply');
-    if (m && names[m[1]]) {
-      a.href += '?usp=pp_url&entry.1508388440=' + encodeURIComponent(names[m[1]]);
+    if (m && (seen[m[1]] || m[1] === 'friend')) {
+      var q = '?usp=pp_url&entry.2033340923=' + encodeURIComponent('학교 종합 안내 화면(카카오톡으로 받은 링크 포함)');
+      if (seen[m[1]]) q += '&entry.2033340923=' + encodeURIComponent(seen[m[1]]);
+      if (m[1] === 'friend') q += '&entry.1327565550=' + encodeURIComponent('카카오톡으로 학교 종합 안내 링크나 학교 SNS(유튜브, 페이스북, 인스타그램, 네이버 블로그)를 받음');
+      a.href += q;
     }
   })();
 </script>
