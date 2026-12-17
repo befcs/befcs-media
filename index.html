@@ -43,6 +43,7 @@
   .facts dl { margin:0; display:grid; grid-template-columns:4.2em 1fr; row-gap:6px; }
   .facts dt { color:#5d7a6c; font-weight:700; }
   .facts dd { margin:0; word-break:keep-all; }
+  .back-home { display:inline-flex; align-items:center; min-height:44px; padding:8px 16px; margin:0 0 6px; border:1.5px solid var(--line); border-radius:12px; text-decoration:none; color:var(--navy); font-weight:700; font-size:15px; }
   .note { font-size:14px; color:var(--ink); margin-top:12px; }
   .note a { color:var(--coral-dark); font-weight:700; }
   details { border:1.5px solid var(--line); border-radius:12px; margin:0 0 8px; background:#fff; }
@@ -96,6 +97,7 @@
 </head>
 <body>
 <main>
+  <a class="back-home" id="back-home" href="https://claude.ai/artifact/GtKon8r9UxPCUDN84aYZkN" hidden>← 작업 홈</a>
   <div class="head">
     <img src="assets/profile.png" alt="예수전도단 독수리가정상담학교">
     <h1>학교 종합 안내</h1>
@@ -176,6 +178,8 @@
   (function () {
     var seen = { yt: '유튜브 영상', ig: '인스타그램', fb: '페이스북', kakao: '카카오톡 채널', blog: '네이버 블로그 글' };
     var m = /[?&]from=([a-z]+)/.exec(location.search);
+    // 간사 작업 홈에서 열었을 때(?from=home)만 「작업 홈」으로 돌아가는 단추를 보입니다. 다른 방문자에게는 숨깁니다.
+    if (m && m[1] === 'home') document.getElementById('back-home').hidden = false;
     var a = document.getElementById('apply');
     if (m && (seen[m[1]] || m[1] === 'friend')) {
       var q = '?usp=pp_url&entry.2033340923=' + encodeURIComponent('학교 종합 안내 화면(카카오톡으로 받은 링크 포함)');
@@ -217,9 +221,9 @@
   })();
 </script>
 <script>
-  // 영상 골라보기: 목록은 share_videos.json 한 곳. 분류마다 views(조회수)가 큰 순서 상위 5편, 누르면 유튜브로 이동.
+  // 영상 골라보기: 목록은 share_videos.json 한 곳. 분류마다 views(조회수)가 큰 순서 상위 3편, 누르면 유튜브로 이동. 조회수는 매주 일요일 아침에 새로 셈.
   (function () {
-    var data = null, cur = null, MAX = 5;
+    var data = null, cur = null, MAX = 3;
     function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
     function render() {
       var chips = document.getElementById('pick-chips'), list = document.getElementById('pick-list');

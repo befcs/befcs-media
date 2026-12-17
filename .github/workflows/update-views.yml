@@ -1,7 +1,7 @@
 name: 영상 조회수 갱신
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 0 * * 0'   # 매주 일요일 09:17(한국 시각) 한 번. 10:30 주간 작업보다 먼저 셈
   workflow_dispatch:
 permissions:
   contents: write
