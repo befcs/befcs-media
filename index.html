@@ -245,7 +245,7 @@
       d.videos.forEach(function (v, i) { v._i = i; v._n = (typeof v.views === 'number' ? v.views : -1); });
       d.videos.sort(function (a, b) { return (b._n - a._n) || (a._i - b._i); });
       d.cats = []; d.videos.forEach(function (v) { if (d.cats.indexOf(v.cat) < 0) d.cats.push(v.cat); });
-      var ORDER = ['부부', '부모·자녀', '감정·화', '관계·대화'];
+      var ORDER = ['부부', '부모·자녀', '감정·화', '수료생 이야기'];
       d.cats.sort(function (a, b) { return ORDER.indexOf(a) - ORDER.indexOf(b); });
       data = d; cur = d.cats[0];
       document.getElementById('pick').hidden = false; render();
