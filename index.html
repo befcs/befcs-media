@@ -31,6 +31,13 @@
   p { margin:0 0 10px; word-break:keep-all; }
   .about { background:var(--sage-soft); border-radius:16px; padding:16px 18px; font-size:15px; color:var(--ink); }
   .about p:last-child { margin:0; }
+  .intro-video { position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#000; margin:22px 0 8px; }
+  .intro-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .vcap { font-size:14px; color:var(--mute); text-align:center; margin:0; }
+  .learn { list-style:none; margin:0; padding:0; font-size:15px; color:var(--ink); }
+  .learn li { padding:10px 0; border-bottom:1px solid var(--line); }
+  .learn li:last-child { border-bottom:0; }
+  .learn b { display:block; color:var(--navy); }
   .videos { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
   .v { display:block; text-decoration:none; color:var(--navy); font-size:13px; font-weight:700; line-height:1.35; }
   .v .t { display:block; aspect-ratio:9/16; border-radius:12px; overflow:hidden; background:var(--sage-soft); margin-bottom:6px; position:relative; }
@@ -106,11 +113,23 @@
     <p class="lead">나를 알고 사랑하며<br>이웃 사랑하기를 배우는 학교</p>
   </div>
 
+  <div class="intro-video"><iframe src="https://www.youtube-nocookie.com/embed/G6lIixfvDW0?rel=0" title="학교 안내 영상" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <p class="vcap">1분 동안 학교를 소개합니다.</p>
+
   <h2>학교 소개</h2>
   <div class="about">
     <p>하나님의 사랑을 경험하여 나를 알고 사랑하며 이웃을 사랑할 수 있는 사람으로 준비되는 학교입니다. 사람의 감정과 관계를 기초부터 배우고, 하나님과의 관계 속에서 실습합니다.</p>
     <p>마음이 힘든 분도, 힘들지 않은 분도 함께 배웁니다. 심리상담사를 기르는 과정은 아닙니다.</p>
   </div>
+
+  <h2>무엇을 배우나요</h2>
+  <ul class="learn">
+    <li><b>나를 알기</b>자아 형성 과정 이해, 성격검사, 심리도식</li>
+    <li><b>가족을 이해하기</b>가족시스템, 가계도</li>
+    <li><b>감정과 마음</b>감정, 욕구감정이해</li>
+    <li><b>대화와 관계</b>공감과 경청, 대화와 갈등해소, 애도와 용서</li>
+    <li><b>믿음과 삶</b>회복의 여정, 기도훈련, 건강한 크리스천의 삶</li>
+  </ul>
 
   <h2>먼저 보세요 <small>글 3편</small></h2>
   <div class="posts" style="margin-top:14px">
@@ -125,14 +144,25 @@
   <div id="pick-list"></div>
   </section>
 
+  <h2>문의</h2>
+  <p style="font-size:14.5px;color:var(--ink)">카카오톡 채널을 추가하면 학교 소식을 받습니다.</p>
+  <a class="btn kakao" data-goatcounter-click="kakao-add-button" data-goatcounter-title="카카오톡 채널 추가 단추" href="http://pf.kakao.com/_qxexevX"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.6 4.7 4.1 5.9l-1 3.7 4.3-2.9c.5.1 1.1.1 1.6.1 5 0 9-3.1 9-6.9S17 3.5 12 3.5z" fill="#3A1D1D"/></svg><span>카카오톡 채널 추가</span></a>
+  <div class="pair">
+    <div class="btn tel2">
+      <a data-goatcounter-click="tel-button" data-goatcounter-title="전화 문의 단추" href="tel:027665884"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="#5d7a6c"/></svg><span>02-766-5884</span></a>
+      <a data-goatcounter-click="home-button" data-goatcounter-title="홈페이지 단추" href="http://www.bedts.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z" fill="#5d7a6c"/></svg><span>bedts.org</span></a>
+    </div>
+    <a class="btn kakao" data-goatcounter-click="kakao-chat-button" data-goatcounter-title="카카오톡 채널 문의 단추" href="http://pf.kakao.com/_qxexevX/chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.6 4.7 4.1 5.9l-1 3.7 4.3-2.9c.5.1 1.1.1 1.6.1 5 0 9-3.1 9-6.9S17 3.5 12 3.5z" fill="#3A1D1D"/></svg><span>카카오톡 채널 문의<small>YWAM BEFCS 야간(토요일반)</small></span></a>
+  </div>
+
   <h2>과정 안내 <small>야간(토요일반)</small></h2>
   <div class="facts">
     <dl>
-      <dt>개강</dt><dd>2027년 3월 6일(토) 입학식, 수료식 10월 9일(토) · 28주(여름 방학 7/26～8/14)</dd>
       <dt>수업</dt><dd>매주 토요일 10:00～18:40</dd>
       <dt>장소</dt><dd>성결회관 별관 4층(선릉역 1번 출구 도보 5분)<br>멀리 계신 분은 온라인(줌) 실시간 참여</dd>
-      <dt>비용</dt><dd>수업료 210만원(오프라인·온라인 같음) · 원서접수비 3만원(반환되지 않습니다)</dd>
       <dt>접수</dt><dd>2027년 3월 5일(금)까지</dd>
+      <dt>개강</dt><dd>2027년 3월 6일(토) 입학식, 수료식 10월 9일(토) · 28주(여름 방학 7/26～8/14)</dd>
+      <dt>비용</dt><dd>수업료 210만원(오프라인·온라인 같음) · 원서접수비 3만원(반환되지 않습니다)</dd>
     </dl>
   </div>
   <p class="note">수업 내용과 일정은 학교 사정에 따라 바뀔 수 있습니다.<br>주간반(평일 낮)은 <a href="http://www.bedts.org/?act=info.page&amp;pcode=sub3_2">홈페이지에서 확인</a>해 주세요.</p>
@@ -143,19 +173,10 @@
   <details><summary>상담사가 되는 과정이에요?</summary><div class="a"><p>심리상담사를 기르는 과정은 아니에요. 나와 가족, 이웃과의 관계를 배우는 학교예요. 이름이 비슷한 다른 곳과 헷갈리지 않도록, 정식 이름은 「예수전도단 독수리가정상담학교(BEFCS)」예요.</p></div></details>
   <details><summary>교회에 안 다녀도 돼요?</summary><div class="a"><p>교회 출석이 지원 자격은 아니에요. 누구나 지원하실 수 있어요. 다만 수업은 기독교 신앙을 바탕으로 진행되고, 토요일 수업은 오전 10시 찬양예배(노래로 드리는 예배)로 시작해요. 예수제자훈련학교(DTS)를 마치지 않은 분은 청강생으로 함께 배우며, 수료증은 발급되지 않아요. 그 밖의 제한은 없어요.</p></div></details>
   <details><summary>언제, 어디서 해요?</summary><div class="a"><p>2027년 3월 6일(토) 입학식으로 시작해 10월 9일(토)에 수료해요(28주, 여름 방학 7/26～8/14). 매주 토요일 10:00～18:40, 성결회관 별관 4층(서울 강남구 테헤란로64길 19, 선릉역 1번 출구에서 걸어서 5분)이에요. 멀리 계신 분은 줌(화상회의)으로 실시간 참여하고, 질문과 소그룹 나눔도 함께해요. 일정은 학교 사정에 따라 바뀔 수 있습니다.</p></div></details>
-  <details><summary>수업료는 얼마예요?</summary><div class="a"><p>수업료는 210만원이에요(오프라인·온라인 같아요). 개강 전에 한 번에 내요. 일시 납부가 어려우시거나 환불이 궁금하시면 학교에 따로 문의해 주세요(아래 「문의」 단추). 수업료에 포함되는 항목도 같은 곳에 물어보세요. 그리고 원서접수비 3만원(반환되지 않습니다)이 따로 있어요.</p></div></details>
-  <details><summary>언제까지, 어떻게 신청해요?</summary><div class="a"><p>원서 접수는 2027년 3월 5일(금)까지예요. 학교 안내 화면 맨 아래 「2027 신청서」를 눌러 적어 보내시고, 제출 뒤에 나오는 안내를 따라 주세요.</p></div></details>
-  <details><summary>더 물어보고 싶어요</summary><div class="a"><p>아래 「문의」의 전화 단추나 카카오톡 채널 단추로 물어보세요.</p></div></details>
-  <details><summary>주간반도 있나요?</summary><div class="a"><p>주간반은 홈페이지에서 확인해 주세요: <a href="http://www.bedts.org/?act=info.page&amp;pcode=sub3_2">http://www.bedts.org/?act=info.page&amp;pcode=sub3_2</a></p></div></details>
-
-  <h2>문의</h2>
-  <div class="pair">
-    <div class="btn tel2">
-      <a data-goatcounter-click="tel-button" data-goatcounter-title="전화 문의 단추" href="tel:027665884"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="#5d7a6c"/></svg><span>02-766-5884</span></a>
-      <a data-goatcounter-click="home-button" data-goatcounter-title="홈페이지 단추" href="http://www.bedts.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z" fill="#5d7a6c"/></svg><span>bedts.org</span></a>
-    </div>
-    <a class="btn kakao" data-goatcounter-click="kakao-chat-button" data-goatcounter-title="카카오톡 채널 문의 단추" href="http://pf.kakao.com/_qxexevX/chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.6 4.7 4.1 5.9l-1 3.7 4.3-2.9c.5.1 1.1.1 1.6.1 5 0 9-3.1 9-6.9S17 3.5 12 3.5z" fill="#3A1D1D"/></svg><span>카카오톡 채널 문의<small>YWAM BEFCS 야간(토요일반)</small></span></a>
-  </div>
+  <details><summary>수업료는 얼마예요?</summary><div class="a"><p>수업료는 210만원이에요(오프라인·온라인 같아요). 개강 전에 한 번에 내요. 일시 납부가 어려우시거나 환불이 궁금하시면 학교에 따로 문의해 주세요(위 「문의」의 전화·카카오톡 채널 단추). 수업료에 포함되는 항목도 같은 곳에 물어보세요. 그리고 원서접수비 3만원(반환되지 않습니다)이 따로 있어요.</p></div></details>
+  <details><summary>언제까지, 어떻게 신청해요?</summary><div class="a"><p>원서 접수는 2027년 3월 5일(금)까지예요. 이 화면 맨 아래 「2027 신청서」 단추를 눌러 적어 보내시고, 보낸 뒤에 나오는 안내를 따라 주세요.</p></div></details>
+  <details><summary>더 물어보고 싶어요</summary><div class="a"><p>위 「문의」의 전화 단추나 카카오톡 채널 단추로 물어보세요.</p></div></details>
+  <details><summary>주간반도 있나요?</summary><div class="a"><p>주간반(평일 낮)은 <a href="http://www.bedts.org/?act=info.page&amp;pcode=sub3_2">홈페이지에서 확인</a>해 주세요.</p></div></details>
 
   <h2>새로운 소식 보기</h2>
   <p style="font-size:14.5px;color:var(--ink)">지금 신청하지 않아도, 아래에서 새로운 소식을 볼 수 있습니다.</p>
@@ -178,6 +199,7 @@
   // 「처음 알게 된 곳」(entry.368774284)은 스스로 답하도록 비워 둡니다. 지인 소개는 「어떻게 전해 받으셨나요」(entry.1327565550)도 채웁니다.
   (function () {
     var seen = { yt: '유튜브 영상', ig: '인스타그램', fb: '페이스북', kakao: '카카오톡 채널', blog: '네이버 블로그 글' };
+    seen.instagram = seen.ig;   // 인스타그램 프로필 링크가 ?from=instagram이라 같은 값으로 읽음
     var m = /[?&]from=([a-z]+)/.exec(location.search);
     // 간사 작업 홈에서 열었을 때(?from=home)만 「작업 홈」으로 돌아가는 단추를 보입니다. 다른 방문자에게는 숨깁니다.
     if (m && m[1] === 'home') document.getElementById('back-home').hidden = false;
