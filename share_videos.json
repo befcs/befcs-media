@@ -1,5 +1,5 @@
 {
-  "_설명": "영상 골라보기 목록(값은 이 파일 한 곳에만 둠). cat=분류 4개(부부·부모·자녀·감정·화·관계·대화, 한국 유튜브 검색 키워드 조사로 정함 12/2), views=조회수(매주 일요일 09:17 한국 시각에 tools/update_views.py가 유튜브에서 새로 읽음, 목록에서 밀려난 옛 영상은 마지막 값). 화면은 분류마다 views 큰 순 상위 3편만 보이고 누르면 유튜브 쇼츠가 열림. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호, text=영상 제목, image=그림 800x800(assets/share_sq).",
+  "_설명": "영상 골라보기 목록(값은 이 파일 한 곳에만 둠). cat=분류 4개(부부·부모·자녀·감정·화·수료생 이야기, 앞의 세 분류는 한국 유튜브 검색 키워드 조사로 정함 12/2, 넷째는 12/19 간사 지시로 관계·대화에서 바꿈), views=조회수(매주 일요일 09:17 한국 시각에 tools/update_views.py가 유튜브에서 새로 읽음, 목록에서 밀려난 옛 영상은 마지막 값). 화면은 분류마다 views 큰 순 상위 3편만 보이고 누르면 유튜브 쇼츠가 열림. 새 쇼츠를 올리면 맨 아래에 한 줄을 더함. id=유튜브 영상 번호, text=영상 제목, image=그림 800x800(assets/share_sq).",
   "description": "나를 알고 사랑하며 이웃 사랑하기를 배우는 학교",
   "videos": [
     {
@@ -28,14 +28,14 @@
       "text": "교회 봉사 총무가 제일 많이 하는 말",
       "image": "assets/share_sq/n2VXRo27K1w.jpg",
       "views": 374,
-      "cat": "관계·대화"
+      "cat": "부모·자녀"
     },
     {
       "id": "E0byjeFHNx4",
       "views": 485,
       "text": "옳은 말인데 왜 싸움이 될까",
       "image": "assets/share_sq/E0byjeFHNx4.jpg",
-      "cat": "관계·대화"
+      "cat": "감정·화"
     },
     {
       "id": "PTggT5aUYZU",
@@ -49,7 +49,7 @@
       "text": "나를 비난하는 말, 이렇게 들어 보세요",
       "image": "assets/share_sq/zKkYoEU_K9g.jpg",
       "views": 887,
-      "cat": "관계·대화"
+      "cat": "부부"
     },
     {
       "id": "F0ztqlpJnuM",
@@ -97,7 +97,7 @@
       "id": "bAWqWRjinfo",
       "views": 154,
       "text": "단톡방에 농담을 올렸는데 다들 읽고 답이 없을 때, 마지막은 반전",
-      "cat": "관계·대화",
+      "cat": "부모·자녀",
       "image": "https://i.ytimg.com/vi/bAWqWRjinfo/hqdefault.jpg"
     },
     {
@@ -120,6 +120,20 @@
       "text": "친구 팀장 소식에 전화 끊고 엄마가 한 말",
       "cat": "부모·자녀",
       "image": "https://i.ytimg.com/vi/ox_Oc0UYPGc/hqdefault.jpg"
+    },
+    {
+      "id": "DRX1wfynZLI",
+      "views": 72,
+      "text": "수료생이 자주 하는 말 「나를 살렸다」",
+      "image": "https://i.ytimg.com/vi/DRX1wfynZLI/hqdefault.jpg",
+      "cat": "수료생 이야기"
+    },
+    {
+      "id": "h2ES3OB4JnY",
+      "views": 1,
+      "text": "혼자 일어설 용기도 없던 때 만난 「참 따뜻한 곳」",
+      "image": "https://i.ytimg.com/vi/h2ES3OB4JnY/hqdefault.jpg",
+      "cat": "수료생 이야기"
     }
   ]
 }
