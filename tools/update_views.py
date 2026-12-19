@@ -11,10 +11,11 @@ import json, re, sys, urllib.request
 CHANNEL = 'UCKoiYvG0m_7f2o-j8yTY-LQ'
 FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; befcs-views/1.0)', 'Accept-Language': 'ko-KR,ko;q=0.9'}
-RULES = [('부부', r'부부|아내|남편|결혼|신혼'),
+RULES = [('수료생 이야기', r'수료생'),
+         ('부부', r'부부|아내|남편|결혼|신혼'),
          ('부모·자녀', r'엄마|아빠|아들|딸|자녀|부모|사춘기|아이|양말'),
          ('감정·화', r'화[가를는나낼날난]|분노|슬픔|감정|애도|뇌|욱|불안|우울|속상|서운|외로|두려|놓친|아른')]
-DEFAULT_CAT = '관계·대화'
+DEFAULT_CAT = '부모·자녀'
 
 
 def get(url):
