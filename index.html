@@ -98,7 +98,7 @@
 </head>
 <body>
 <main>
-  <a class="back-home" id="back-home" href="https://claude.ai/artifact/GtKon8r9UxPCUDN84aYZkN" hidden>← 작업 홈</a>
+  <a class="back-home" id="back-home" href="https://claude.ai/artifact/K7mK8GbTJ7pU71dHa46g9i" hidden>← 작업 홈</a>
   <div class="head">
     <img src="assets/profile.png" alt="예수전도단 독수리가정상담학교">
     <h1>학교 종합 안내</h1>
@@ -179,7 +179,7 @@
   (function () {
     var seen = { yt: '유튜브 영상', ig: '인스타그램', fb: '페이스북', kakao: '카카오톡 채널', blog: '네이버 블로그 글' };
     var m = /[?&]from=([a-z]+)/.exec(location.search);
-    // 간사 작업 홈에서 열었을 때(?from=home)만 「작업 홈」으로 돌아가는 단추를 보입니다. 다른 방문자에게는 숨깁니다.
+    // New_작업홈에서 열었을 때(?from=home)만 「작업 홈」으로 돌아가는 단추를 보입니다. 다른 방문자에게는 숨깁니다.
     if (m && m[1] === 'home') document.getElementById('back-home').hidden = false;
     var a = document.getElementById('apply');
     if (m && (seen[m[1]] || m[1] === 'friend')) {
